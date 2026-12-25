@@ -1,16 +1,99 @@
 <!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Privacy overview for RPI Central."><title>Privacy · RPI Central</title><link rel="icon" href="assets/app-icon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/styles.css"></head>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy · RPI Central</title>
+  <meta name="description" content="What RPI Central keeps on your device, what it saves online, and what other people can see.">
+  <link rel="canonical" href="https://phonixdrive.github.io/RPI-Central/privacy.html">
+  <link rel="icon" href="assets/app-icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
 <body>
-  <nav class="site-nav"><div class="nav-inner"><a class="brand" href="index.html"><img src="assets/app-icon.svg" alt=""><span>RPI Central</span></a><div class="nav-links"><a href="index.html">Home</a><a aria-current="page" href="privacy.html">Privacy</a><a href="support.html">Support</a><a class="button" href="https://github.com/phonixdrive/RPI-Central">GitHub</a></div></div></nav>
-  <main class="container prose"><span class="eyebrow">Privacy Policy</span><h1>Your data should serve you.</h1><p><strong>Effective September 28, 2026.</strong> This policy explains how RPI Central collects, uses, shares, retains, and deletes information.</p>
-    <h2>Information stored on your device</h2><p>Course selections, personal events, grades, notes, GPA overrides, tasks, dashboard settings, meal-plan state, Flex Dollars planning, study-timer preferences, and imported calendar state are primarily stored on your device. If you enable cloud backup, a backup copy is associated with your authenticated account in Firebase and can be read only by you.</p>
-    <h2>Calendar access</h2><p>RPI Central requests calendar permission only when you choose calendar import or sync features. Google and Outlook calendar access is mediated by accounts configured in Apple Calendar through EventKit. Imported event titles, times, and locations are used to display your combined calendar and are not used for advertising or tracking.</p>
-    <h2>Account and social information</h2><p>If you create an account or use Social, Firebase processes your account email address, Firebase user identifier, display name, username, friendships, requests, group membership, messages, comments, polls, activity posts, shared schedules, shared locations (only if you turn location sharing on), notification preferences, device notification tokens, and cloud backups. This information is used only to authenticate you and provide the features you request. Public social profile records do not store your authentication email address.</p>
-    <h2>Sharing and service providers</h2><p>Schedule sharing is optional and limited to accepted friends when enabled. Social content is shared with the people or groups you select. RPI Central uses Apple system services and Google Firebase for authentication, database storage, and push notifications. These providers are expected to protect information consistently with their applicable terms and privacy commitments. RPI Central does not sell personal information, display advertising, or track users across other companies’ apps or websites.</p>
-    <h2>Location</h2><p>Location sharing is off until you turn it on in Social › Map. When it is on, RPI Central stores your most recent location, its accuracy, the campus building it matches (for example, “In DCC”), and when it was updated, and makes it readable only by the accepted friends you choose. You can share for an hour, until the end of the day, or until you turn it off, and you can share only the building you are in instead of your exact position. Background updates happen only if you turn them on and grant “Always” location access; the app then updates after you move a significant distance or arrive at a part of campus. Turning on Ghost mode, signing out, or deleting your account deletes your shared location immediately, removing a friend stops sharing with them, and expired or abandoned locations are deleted automatically. Your location is never sold, used for advertising, or shared with anyone other than the friends you choose. The shuttle map displays vehicle and route information supplied by the shuttle service and does not use your location.</p>
-    <h2>Retention, choices, and deletion</h2><p>Local data remains until you remove it or delete the app. Cloud data remains while your account is active or as needed to operate the service. You can revoke Calendar, Location, and notification access in iOS Settings, turn off schedule or location sharing in Social, and remove individual local or cloud entries in the app. To delete your account and associated cloud data, open Social, choose Profile, and tap <strong>Delete account</strong>. The app submits the deletion immediately and signs you out. Data that must be retained by law, if any, may be kept only for the required period.</p>
-    <h2>Changes and questions</h2><p>Material changes will be reflected on this page with a new effective date. For privacy questions, use the project’s <a href="support.html">support guidance</a>. Report security vulnerabilities privately through <a href="https://github.com/phonixdrive/RPI-Central/security/advisories/new">GitHub Security Advisories</a>.</p>
+  <a class="skip" href="#main">Skip to content</a>
+  <header><div class="wrap">
+    <a class="brand" href="./"><img src="assets/app-icon.svg" alt="" width="34" height="34">RPI Central</a>
+    <nav aria-label="Site"><ul><li><a href="privacy.html" aria-current="page">Privacy</a></li><li><a href="support.html">Support</a></li><li><a href="changelog.html">What’s new</a></li></ul></nav>
+  </div></header>
+  <main id="main" class="wrap text">
+  <h1>Privacy</h1>
+  <p>RPI Central is made by a student, not by RPI. This page covers the web app, the iPhone app, and this website. Last changed December 25, 2026.</p>
+
+  <h2 id="short">The short version</h2>
+  <ul>
+    <li>Without an account, your classes, grades, and tasks are saved only on your device.</li>
+    <li>With an email account, a private copy of them is also saved online about once a week.</li>
+    <li>Other people can see some of what you do in Social, and in a few places they could see more than the app shows. Read <a href="#others">What other people can see</a> before you post anything private.</li>
+    <li>There are no ads or analytics, and your data isn’t sold.</li>
+  </ul>
+
+  <h2 id="device">On your device</h2>
+  <p>Your classes, events, grades, notes, tasks, dining numbers, settings, and imported calendars are saved on your phone or in your browser. They stay there until you remove them, delete the app, or clear the site’s data.</p>
+  <p>The app still loads things from the internet when you’re not signed in. Menus, campus events, and the web app’s shuttle times come through our relay, a small server hosted by Render. The web app also asks the relay for the latest details on your classes, so the relay sees their section numbers and your IP address. Our code doesn’t save those requests. Render may keep its own logs.</p>
+
+  <h2 id="account">If you make an account</h2>
+  <p>Your account is stored in Google Firebase: your email address, name, username, friends, friend requests, messages, comments, polls, plans, class links, class ratings, sharing choices, people you’ve blocked, and the codes used to send notifications to your phone.</p>
+  <p>Your username starts out as the part of your email before the @. If you sign up with your RPI email, anyone who sees your username can work out your address. You can’t change it in the app yet.</p>
+  <p>A guest account only needs a name. It doesn’t get saved copies, and you can’t get it back after you sign out.</p>
+  <p>Signing in puts you in a group for each class and section you’ve added, even if you don’t share your schedule. Everyone in the group can see your name and username.</p>
+
+  <h2 id="copies">Saved copies</h2>
+  <p>If you’re signed in with an email account, the app saves a copy of your data about once a week. There’s no switch to turn this off. The copy includes your classes, grades, notes, tasks, events, dining numbers, and the private link to your Blackboard calendar. On iPhone it also includes the events you imported from Apple Calendar, with their titles, places, and times.</p>
+  <p>Other people using RPI Central can’t open your copies. They aren’t end-to-end encrypted, so the student who runs RPI Central technically could. You can delete them in Settings.</p>
+
+  <h2 id="others">What other people can see</h2>
+  <ul>
+    <li><strong>Anyone who’s signed in, guests included:</strong> your name, your username, and whether you share your schedule or location. If you share your schedule, also a list of your classes and sections.</li>
+    <li><strong>Anyone who’s signed in and looks past the app:</strong> plans you post, your answers to other people’s plans, and your friend groups. The app shows a plan only to the people you pick, but the database doesn’t stop anyone else from reading it. Don’t put anything private in a plan.</li>
+    <li><strong>People in your classes:</strong> your name, your username, and what you post in class chats, comments, links, and polls.</li>
+    <li><strong>Friends:</strong> your class schedule, if you share it. When you share an event, the friends you pick get a copy with your name on it.</li>
+    <li><strong>People in a chat:</strong> your messages in it. Messages aren’t end-to-end encrypted. If someone reports a message, up to 500 characters of it are saved with the report.</li>
+    <li><strong>Class ratings:</strong> the app shows averages, but each rating is stored under your account ID. A signed-in person who looked could tell which one is yours.</li>
+    <li><strong>Search:</strong> people can find you by name or username, and the app may suggest you to others as someone new.</li>
+  </ul>
+
+  <h2 id="location">Location</h2>
+  <p>Sharing your location is off until you turn it on. When it’s on, the friends you pick can see your latest position, how accurate it is, the building you’re in, and when it was updated. Only the latest position is kept, not a history.</p>
+  <p>If you share only your building, friends see the building you’re in. When you aren’t at a campus building, they get your position rounded to about 100 meters instead.</p>
+  <p>You can share for an hour, until the end of the day, or until you turn it off. When the time is up, the app stops showing your location. The last position stays stored, and the friends you picked could still read it, until you next open the app.</p>
+  <p>Ghost Mode, signing out, and deleting your account all remove it right away. Removing a friend doesn’t: they could still read it until your app next updates your location. Turn on Ghost Mode first if that matters.</p>
+  <p>The iPhone app updates your location in the background only if you turn that on and allow it in iOS Settings. The shuttle and campus maps can also show where you are. That stays on your device.</p>
+
+  <h2 id="notifications">Notifications</h2>
+  <p>When you send a message, its text goes through our relay to Google, and to Apple for iPhones, so it can appear as a notification. If that doesn’t work, a copy is saved in the other person’s alerts.</p>
+
+  <h2 id="calendars">Calendars and syllabus files</h2>
+  <p>The iPhone app asks for calendar access only when you turn on importing. It reads the calendars in Apple Calendar, including Google and Outlook calendars you’ve added there. On the web, you paste a calendar link. Your browser tries to open it first. If that doesn’t work and you’re signed in, our relay opens it for you.</p>
+  <p>A syllabus you import is read on your device and isn’t uploaded. For a photo, the web app downloads text-recognition files from jsDelivr.</p>
+
+  <h2 id="companies">Other companies</h2>
+  <p>Each of these can see your IP address when the app contacts it.</p>
+  <ul>
+    <li><strong>Google:</strong> Firebase stores accounts and shared data, hosts the web app, and delivers notifications. The web app’s font comes from Google Fonts.</li>
+    <li><strong>Apple:</strong> iPhone notifications and maps.</li>
+    <li><strong>Render:</strong> runs our relay.</li>
+    <li><strong>OpenStreetMap:</strong> map pictures in the web app.</li>
+    <li><strong>GitHub:</strong> course lists for the iPhone app, and this website.</li>
+    <li><strong>mcsrvstat.us:</strong> gets the address of a Minecraft server you add, to check whether it’s online.</li>
+    <li><strong>Rate My Professors:</strong> opens only when you tap a link. If you save a link for an instructor, it’s stored with your account ID so other students get it too.</li>
+    <li><strong>Claude:</strong> only if you use it. Open Claude puts the classes you’ve taken in the link. If you add the RPI Central connector, Claude sends our relay course codes, section numbers, finished classes, and your preferences. A snapshot is a file you make and attach yourself, and it doesn’t go through our relay.</li>
+  </ul>
+
+  <h2 id="delete">Deleting your account</h2>
+  <p>In Social, open your profile and choose Delete Account. This removes your sign-in, saved copies, location, shared schedule, friendships, and the messages and comments you wrote in your chats and classes. It also takes your name off your profile.</p>
+  <p>Some things stay, because the part that removes them isn’t running yet: your answers to plans and the class links and polls you added, which include your name; your class ratings; old friend requests; events you shared to someone’s calendar; reports; and your account ID in old chats and class groups.</p>
+  <p>What’s on your device stays until you delete the app or clear the site’s data.</p>
+
+  <h2 id="site">This website</h2>
+  <p>This site sets no cookies and has no trackers. GitHub hosts it.</p>
+
+  <h2 id="questions">Questions</h2>
+  <p>See <a href="support.html">Support</a>. To report a security problem, use <a href="https://github.com/phonixdrive/RPI-Central/security/advisories/new">GitHub’s private form</a>, so it stays private until it’s fixed.</p>
   </main>
-  <footer><div class="container footer-inner"><span>Unofficial student project.</span><a href="index.html">Back home</a></div></footer>
-</body></html>
+  <footer><div class="wrap small muted">
+    <p>RPI Central is a student project. It isn’t affiliated with or endorsed by Rensselaer Polytechnic Institute.</p>
+    <ul><li><a href="https://rpi-central.web.app">Web app</a></li><li><a href="https://testflight.apple.com/join/chA8WKUu">iPhone app</a></li><li><a href="privacy.html" aria-current="page">Privacy</a></li><li><a href="support.html">Support</a></li><li><a href="changelog.html">What’s new</a></li></ul>
+  </div></footer>
+</body>
+</html>

@@ -1,12 +1,42 @@
 <!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Support and troubleshooting for RPI Central."><title>Support · RPI Central</title><link rel="icon" href="assets/app-icon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/styles.css"></head>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support · RPI Central</title>
+  <meta name="description" content="Quick fixes for RPI Central, and how to report a problem or send an idea.">
+  <link rel="canonical" href="https://phonixdrive.github.io/RPI-Central/support.html">
+  <link rel="icon" href="assets/app-icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
 <body>
-  <nav class="site-nav"><div class="nav-inner"><a class="brand" href="index.html"><img src="assets/app-icon.svg" alt=""><span>RPI Central</span></a><div class="nav-links"><a href="index.html">Home</a><a href="privacy.html">Privacy</a><a aria-current="page" href="support.html">Support</a><a class="button" href="https://github.com/phonixdrive/RPI-Central">GitHub</a></div></div></nav>
-  <main class="container prose"><span class="eyebrow">Support</span><h1>Let’s narrow it down.</h1><p>RPI Central is an active development project. Reproducible reports with the affected semester and screen are the most useful.</p>
-    <h2>Before reporting a problem</h2><ul><li>Confirm you are using the latest build.</li><li>Check the selected current term and “Started college” setting.</li><li>Allow a loading indicator to finish, but note that the app should remain interactive.</li><li>For social or cloud features, confirm that you are signed in and online.</li><li>Never include access tokens, private messages, or personal calendar details in a public issue.</li></ul>
-    <h2>Common checks</h2><h3>Course room or instructor is stale</h3><p>Open the Courses tab while online/in the latest bundled build. Current-term enrollments should refresh without removing and re-adding the class.</p><h3>A chat repeatedly says New</h3><p>Open the thread, return to Chat, and note whether another account actually sent a newer message. Include the chat type—DM, friend group, or class group—in the report.</p><h3>Dashboard layout resets</h3><p>Reorder cards, leave edit mode, background and reopen the app. Report whether the issue follows a normal relaunch, an Xcode stop, or a full uninstall; uninstalling removes local app storage.</p>
-    <h2>Open an issue</h2><p><a class="button primary" href="https://github.com/phonixdrive/RPI-Central/issues/new?template=bug_report.yml">Report a bug</a> <a class="button" href="https://github.com/phonixdrive/RPI-Central/issues/new?template=feature_request.yml">Request a feature</a></p>
+  <a class="skip" href="#main">Skip to content</a>
+  <header><div class="wrap">
+    <a class="brand" href="./"><img src="assets/app-icon.svg" alt="" width="34" height="34">RPI Central</a>
+    <nav aria-label="Site"><ul><li><a href="privacy.html">Privacy</a></li><li><a href="support.html" aria-current="page">Support</a></li><li><a href="changelog.html">What’s new</a></li></ul></nav>
+  </div></header>
+  <main id="main" class="wrap text">
+    <h1>Support</h1>
+    <h2>Quick fixes</h2>
+    <h3>My classes are gone</h3>
+    <p>The web app saves to the browser you used, so another browser, a private window, or the app on your Home Screen starts empty. If you have an account, sign in, open Settings, then Phone &amp; Web Sync, and choose Get latest saved copy.</p>
+    <h3>My phone and the web app don’t match</h3>
+    <p>They don’t sync by themselves. In Phone &amp; Web Sync, save on one, then load it on the other.</p>
+    <h3>Reminders don’t show up on the web</h3>
+    <p>They only come while RPI Central is open. The iPhone app can remind you anytime.</p>
+    <h3>Menus or shuttles won’t load</h3>
+    <p>Wait a minute and try again. The server behind them goes to sleep when nobody’s using it.</p>
+    <h2>Report a problem or send an idea</h2>
+    <p>Say what you were doing, what happened, and whether you use the web app or the iPhone app. Reports are public, so leave out passwords, grades, and private messages. You need a free GitHub account.</p>
+    <div class="buttons"><a class="button main" href="https://github.com/phonixdrive/RPI-Central/issues/new?template=bug_report.yml">Report a problem</a><a class="button" href="https://github.com/phonixdrive/RPI-Central/issues/new?template=feature_request.yml">Send an idea</a></div>
+    <p>Found a security problem? Use <a href="https://github.com/phonixdrive/RPI-Central/security/advisories/new">GitHub’s private form</a> instead.</p>
+    <h2>Get the iPhone beta</h2>
+    <p>Install Apple’s free TestFlight app, then open the <a href="https://testflight.apple.com/join/chA8WKUu">invite link</a>. Updates come through TestFlight.</p>
   </main>
-  <footer><div class="container footer-inner"><span>Do not post credentials or private student data.</span><a href="index.html">Back home</a></div></footer>
-</body></html>
+  <footer><div class="wrap small muted">
+    <p>RPI Central is a student project. It isn’t affiliated with or endorsed by Rensselaer Polytechnic Institute.</p>
+    <ul><li><a href="https://rpi-central.web.app">Web app</a></li><li><a href="https://testflight.apple.com/join/chA8WKUu">iPhone app</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="support.html" aria-current="page">Support</a></li><li><a href="changelog.html">What’s new</a></li></ul>
+  </div></footer>
+</body>
+</html>

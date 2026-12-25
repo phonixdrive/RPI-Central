@@ -3,69 +3,82 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="RPI Central is an unofficial iOS campus companion for courses, calendars, deadlines, utilities, and friends at Rensselaer Polytechnic Institute.">
-  <meta name="theme-color" content="#0b0d14">
-  <title>RPI Central — Your semester, in one place</title>
+  <title>RPI Central: classes, deadlines, and campus for RPI students</title>
+  <meta name="description" content="A free, student-made app for RPI: your next room, what’s due, shuttle times, and dining menus. Works in any browser. Not affiliated with RPI.">
+  <link rel="canonical" href="https://phonixdrive.github.io/RPI-Central/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="RPI Central">
+  <meta property="og:title" content="RPI Central, a student-made app for RPI">
+  <meta property="og:description" content="Your next room, what’s due, shuttle times, and dining menus. Works in any browser, with an iPhone app in beta.">
+  <meta property="og:url" content="https://phonixdrive.github.io/RPI-Central/">
+  <meta property="og:image" content="https://phonixdrive.github.io/RPI-Central/assets/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="RPI Central’s Home screen, showing the next class and its room.">
   <link rel="icon" href="assets/app-icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <nav class="site-nav" aria-label="Primary navigation">
-    <div class="nav-inner">
-      <a class="brand" href="index.html"><img src="assets/app-icon.svg" alt=""><span>RPI Central</span></a>
-      <div class="nav-links">
-        <a href="#features">Features</a>
-        <a href="privacy.html">Privacy</a>
-        <a href="support.html">Support</a>
-        <a class="button" href="https://testflight.apple.com/join/chA8WKUu">TestFlight</a>
-      </div>
-    </div>
-  </nav>
-
-  <main id="main">
-    <section class="container hero">
+  <a class="skip" href="#main">Skip to content</a>
+  <header><div class="wrap">
+    <a class="brand" href="./"><img src="assets/app-icon.svg" alt="" width="34" height="34">RPI Central</a>
+    <nav aria-label="Site"><ul><li><a href="privacy.html">Privacy</a></li><li><a href="support.html">Support</a></li><li><a href="changelog.html">What’s new</a></li></ul></nav>
+  </div></header>
+  <main id="main" class="wrap">
+    <section class="hero phone">
       <div>
-        <span class="eyebrow">Fall 2026 ready · Unofficial student project</span>
-        <h1>Your semester, in one place.</h1>
-        <p class="lead">Courses, rooms, deadlines, academic dates, campus utilities, and friends—organized around the way an RPI semester actually works.</p>
-        <div class="hero-actions">
-          <a class="button primary" href="https://testflight.apple.com/join/chA8WKUu">Download on TestFlight</a>
-          <a class="button" href="https://github.com/phonixdrive/RPI-Central">View source on GitHub</a>
-          <a class="button" href="support.html">Get support</a>
-        </div>
+        <p class="muted small first">Student-made. Not an official RPI app.</p>
+        <h1>Your next room, what’s due, and when the shuttle comes.</h1>
+        <p>Add your classes, and RPI Central shows where each one meets, how long the walk is, and what the dining halls are serving today.</p>
+        <div class="buttons"><a class="button main" href="https://rpi-central.web.app">Open the web app</a><a class="button" href="https://testflight.apple.com/join/chA8WKUu">Get the iPhone app</a></div>
+        <p class="muted small">Free, and you don’t need an account to start. The iPhone app is a beta, so it installs through Apple’s free TestFlight app.</p>
       </div>
-      <div class="phone-card" aria-label="Illustration of the RPI Central Home dashboard">
-        <div class="phone-screen">
-          <div class="mini-status"><span>RPI Central</span><span>Fall 2026</span></div>
-          <div class="next-card"><span class="muted">NEXT · 18 MIN</span><strong>CSCI 2300 · Data Structures</strong><div class="room">DCC 318</div><span class="muted">Assignment 2 due tonight</span></div>
-          <div class="mini-grid"><div><strong>Shuttle</strong><br>Live campus map</div><div><strong>Dining</strong><br>Commons open</div></div>
-        </div>
-      </div>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/home-dark.jpg">
+        <img class="shot" src="assets/home-light.jpg" width="780" height="1688" alt="The Home screen on a phone: the next shuttles, an open dining spot, the next class with its room, and two things due this week.">
+      </picture>
     </section>
-
-    <section id="features" class="container section">
-      <div class="section-heading"><span class="eyebrow">Designed for campus life</span><h2>Useful between every class.</h2><p>RPI Central brings planning and daily campus tools into a consistent, customizable SwiftUI experience.</p></div>
-      <div class="feature-grid">
-        <article class="card"><div class="icon">01</div><h3>Term-aware calendar</h3><p>Official academic dates, class schedules, personal events, external calendars, and persistent day/week/month layouts.</p></article>
-        <article class="card"><div class="icon">02</div><h3>Course planning</h3><p>Search bundled catalogs, inspect sections and prerequisites, and keep current-term room and instructor details refreshed.</p></article>
-        <article class="card"><div class="icon">03</div><h3>Adaptive Home</h3><p>Reorder persistent dashboard cards and choose compact, wide, or large layouts for the information you use most.</p></article>
-        <article class="card"><div class="icon">04</div><h3>Deadlines and reminders</h3><p>See what is next, connect work to classes, and schedule local notifications without blocking the interface while data loads.</p></article>
-        <article class="card"><div class="icon">05</div><h3>Campus utilities</h3><p>Check shuttle positions, dining hours, meal swipes, Flex Dollars pacing, and a focused study timer.</p></article>
-        <article class="card"><div class="icon">06</div><h3>Friends and classes</h3><p>Direct messages, groups, class communities, friend schedules, and privacy-controlled current calendar activity.</p></article>
-      </div>
+    <section class="row">
+      <div><h2>Find a schedule that fits</h2><p>Pick your courses and compare the schedules that work. Keep a day free, skip early mornings, or sort by the fewest gaps.</p><p class="muted small">You still register in SIS. Seat counts can be a few hours old.</p></div>
+      <picture>
+        <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="assets/builder-phone-dark.jpg" width="780" height="1688">
+        <source media="(max-width: 760px)" srcset="assets/builder-phone-light.jpg" width="780" height="1688">
+        <source media="(prefers-color-scheme: dark)" srcset="assets/builder-dark.jpg">
+        <img class="shot" src="assets/builder-light.jpg" width="1680" height="1140" loading="lazy" alt="The schedule builder with four spring courses. It lists the schedules that fit and shows the first one as a week.">
+      </picture>
     </section>
-
-    <section class="container section split">
-      <div class="callout"><div class="stat">One schedule</div><h2>Phone, web, and external calendars.</h2><p class="muted">Import authorized Google and Outlook calendars through EventKit, maintain local-first app data, and create weekly recovery backups when signed in.</p></div>
-      <div class="callout"><div class="stat">Your control</div><h2>Privacy before presence.</h2><p class="muted">Schedule sharing is opt-in and friend-gated. Live person-location sharing is not implemented, and private credentials stay outside the repository.</p><a class="button" href="privacy.html">Read the privacy overview</a></div>
+    <section class="row phone">
+      <div><h2>Know where you’re going</h2><p>My Day puts your classes on a campus map in order, with the walk between each one. It tells you when a walk is tight.</p></div>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/day-dark.jpg">
+        <img class="shot" src="assets/day-light.jpg" width="780" height="1688" loading="lazy" alt="The campus map with one day’s classes joined by a dashed line, and a list showing the minutes between them.">
+      </picture>
     </section>
-
-    <section class="container section">
-      <div class="callout"><h2>Built in the open.</h2><p class="lead">RPI Central is an active student project. Explore the code, report a reproducible issue, or propose a focused improvement.</p><div class="hero-actions"><a class="button primary" href="https://github.com/phonixdrive/RPI-Central/issues">Open issues</a><a class="button" href="https://github.com/phonixdrive/RPI-Central/blob/main/CONTRIBUTING.md">Contributing guide</a></div></div>
+    <section class="row phone">
+      <div><h2>Catch the shuttle</h2><p>See when the next bus reaches your stop, and where the buses are right now. When RPI isn’t tracking a bus, you get the timetable instead.</p></div>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/shuttle-dark.jpg">
+        <img class="shot" src="assets/shuttle-light.jpg" width="780" height="1688" loading="lazy" alt="The shuttle tracker for the ECAV stop: a North bus is 6 minutes away, with both routes on a map and the times for each stop.">
+      </picture>
+    </section>
+    <section class="row phone">
+      <div><h2>See what’s due</h2><p>Add assignments and exams yourself, pull the dates out of a syllabus, or connect your Blackboard calendar.</p><p class="muted small">Your syllabus is read on your device and isn’t uploaded. Blackboard needs a free account.</p></div>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/due-dark.jpg">
+        <img class="shot" src="assets/due-light.jpg" width="780" height="980" loading="lazy" alt="The Upcoming list: a problem set due tomorrow, a quiz on Thursday, and an exam next week.">
+      </picture>
+    </section>
+    <section class="list"><h2>Good to know</h2>
+      <div><h3>Web or iPhone?</h3><p>The web app works on any phone or computer, but its reminders only come while it’s open. The iPhone app adds widgets, an Apple Watch app, and reminders that come anytime.</p></div>
+      <div><h3>Is this run by RPI?</h3><p>No. A student makes it. RPI doesn’t run it or endorse it.</p></div>
+      <div><h3>What happens to my data?</h3><p>Without an account, it’s saved only on your device. With one, a private copy is also saved online about once a week. There are no ads or analytics. <a href="privacy.html">Read the privacy page</a></p></div>
+      <div><h3>Something wrong or missing?</h3><p><a href="support.html">Get help or send an idea</a>. The code is <a href="https://github.com/phonixdrive/RPI-Central">on GitHub</a>.</p></div>
     </section>
   </main>
-
-  <footer><div class="container footer-inner"><span>RPI Central is not affiliated with Rensselaer Polytechnic Institute.</span><span><a href="privacy.html">Privacy</a> · <a href="support.html">Support</a> · <a href="changelog.html">Changelog</a></span></div></footer>
+  <footer><div class="wrap small muted">
+    <p>RPI Central is a student project. It isn’t affiliated with or endorsed by Rensselaer Polytechnic Institute.</p>
+    <ul><li><a href="https://rpi-central.web.app">Web app</a></li><li><a href="https://testflight.apple.com/join/chA8WKUu">iPhone app</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="support.html">Support</a></li><li><a href="changelog.html">What’s new</a></li></ul>
+  </div></footer>
 </body>
 </html>
